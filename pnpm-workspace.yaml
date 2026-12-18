@@ -1,0 +1,18 @@
+ignoredBuiltDependencies:
+  - unrs-resolver
+
+# pnpm 10.6.x (packageManager in package.json) reads onlyBuiltDependencies;
+# newer pnpm reads allowBuilds. The Amplify Gen 3 build needs both packages' scripts.
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+
+# A flat node_modules. The Amplify Next.js adapter packages the proxy
+# (src/proxy.ts) on its own and can't copy a package that is a link into
+# pnpm's store; Next.js's tracing pulls @opentelemetry/api into it (a peer
+# that @aws-amplifygen3/auth-js installs via better-auth).
+nodeLinker: hoisted

@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ShlauRadarLocationLiveTest",
+      "Effect": "Allow",
+      "Action": [
+        "geo-places:Geocode",
+        "geo-places:SearchNearby"
+      ],
+      "Resource": "arn:aws:geo-places:eu-west-1::provider/default"
+    }
+  ]
+}

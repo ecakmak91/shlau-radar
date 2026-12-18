@@ -1,0 +1,288 @@
+{
+  "$comment": "Recorded shape of a geo-places SearchNearby response (API v2). Fictional businesses around a fixed centre (40.99, 29.03); positions are exact distances and bearings from it. Not real data.",
+  "PricingBucket": "Stored",
+  "ResultItems": [
+    {
+      "PlaceId": "AQAAAFixture-cafe-1",
+      "PlaceType": "PointOfInterest",
+      "Title": "Kare Kahve Evi",
+      "Address": {
+        "Label": "Moda Caddesi 12, 34710 Kadıköy/İstanbul, Türkiye",
+        "Country": {
+          "Code2": "TR",
+          "Code3": "TUR",
+          "Name": "Türkiye"
+        },
+        "Locality": "İstanbul",
+        "District": "Kadıköy",
+        "Street": "Moda Caddesi",
+        "AddressNumber": "12"
+      },
+      "Position": [
+        29.040111,
+        40.997631
+      ],
+      "Distance": 1200,
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        },
+        {
+          "Id": "bakery_and_baked_goods_store",
+          "Name": "Bakery and Baked Goods Store",
+          "LocalizedName": "Bakery and Baked Goods Store",
+          "Primary": false
+        }
+      ],
+      "Contacts": {
+        "Phones": [
+          {
+            "Value": "+90 216 555 01 23"
+          }
+        ],
+        "Websites": [
+          {
+            "Value": "https://kare-kahve.example"
+          }
+        ],
+        "Emails": [
+          {
+            "Value": "merhaba@kare-kahve.example"
+          }
+        ]
+      }
+    },
+    {
+      "PlaceId": "AQAAAFixture-cafe-2",
+      "PlaceType": "PointOfInterest",
+      "Title": "Lokanta Deniz",
+      "Address": {
+        "Label": "Bahariye Caddesi 40, 34714 Kadıköy/İstanbul, Türkiye",
+        "Country": {
+          "Code2": "TR",
+          "Name": "Türkiye"
+        }
+      },
+      "Position": [
+        29.03,
+        40.959423
+      ],
+      "Distance": 3400,
+      "Categories": [
+        {
+          "Id": "restaurant",
+          "Name": "Restaurant",
+          "LocalizedName": "Restaurant",
+          "Primary": true
+        },
+        {
+          "Id": "cafeteria",
+          "Name": "Cafeteria",
+          "LocalizedName": "Cafeteria",
+          "Primary": false
+        }
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-far",
+      "PlaceType": "PointOfInterest",
+      "Title": "Uzak Kafe",
+      "Address": {
+        "Label": "Bağdat Caddesi 900, Maltepe/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.139293,
+        40.942284
+      ],
+      "Distance": 10600,
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ],
+      "Contacts": {
+        "Phones": [
+          {
+            "Value": "+90 216 555 09 99"
+          }
+        ]
+      }
+    },
+    {
+      "PlaceId": "AQAAAFixture-cafe-1",
+      "PlaceType": "PointOfInterest",
+      "Title": "Kare Kahve Evi",
+      "Address": {
+        "Label": "Moda Caddesi 12, 34710 Kadıköy/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.040111,
+        40.997631
+      ],
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-cafe-1-alt",
+      "PlaceType": "PointOfInterest",
+      "Title": "KARE  KAHVE EVİ Ltd.",
+      "Address": {
+        "Label": "Moda Caddesi 12, 34710 Kadıköy/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.040195,
+        40.997694
+      ],
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-no-address",
+      "PlaceType": "PointOfInterest",
+      "Title": "Adressiz Büfe",
+      "Address": {
+        "Country": {
+          "Code2": "TR",
+          "Name": "Türkiye"
+        }
+      },
+      "Position": [
+        29.020469,
+        40.99
+      ],
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-street",
+      "PlaceType": "Street",
+      "Title": "Kahve Sokak",
+      "Address": {
+        "Label": "Kahve Sokak, Kadıköy/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.031035,
+        40.994428
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-no-position",
+      "PlaceType": "PointOfInterest",
+      "Title": "Konumsuz Kafe",
+      "Address": {
+        "Label": "Söğütlüçeşme Caddesi 5, Kadıköy/İstanbul, Türkiye"
+      },
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ]
+    },
+    {
+      "PlaceId": "AQAAAFixture-built-address",
+      "PlaceType": "PointOfInterest",
+      "Title": "Fırın Ustası",
+      "Address": {
+        "Street": "Güneşli Bahçe Sokak",
+        "AddressNumber": "7",
+        "District": "Kadıköy",
+        "Locality": "İstanbul",
+        "Country": {
+          "Code2": "TR",
+          "Name": "Türkiye"
+        }
+      },
+      "Position": [
+        29.0042,
+        41.001239
+      ],
+      "Categories": [
+        {
+          "Id": "bakery_and_baked_goods_store",
+          "Name": "Bakery and Baked Goods Store",
+          "LocalizedName": "Bakery and Baked Goods Store",
+          "Primary": true
+        },
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": false
+        }
+      ],
+      "Contacts": {
+        "Websites": [
+          {
+            "Value": "www.firin-ustasi.example"
+          }
+        ],
+        "Phones": [
+          {
+            "Value": "call us"
+          }
+        ]
+      }
+    },
+    {
+      "PlaceId": "AQAAAFixture-chain",
+      "PlaceType": "PointOfInterest",
+      "Title": "Zincir Coffee Kadıköy",
+      "Address": {
+        "Label": "Rıhtım Caddesi 1, Kadıköy/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.02663,
+        40.992544
+      ],
+      "Categories": [
+        {
+          "Id": "coffee_shop",
+          "Name": "Coffee Shop",
+          "LocalizedName": "Coffee Shop",
+          "Primary": true
+        }
+      ],
+      "BusinessChains": [
+        {
+          "Name": "Zincir Coffee",
+          "Id": "Zincir_Coffee"
+        }
+      ],
+      "Contacts": {
+        "Websites": [
+          {
+            "Value": "javascript:alert(1)"
+          }
+        ]
+      }
+    }
+  ],
+  "NextToken": "fixture-next-page"
+}

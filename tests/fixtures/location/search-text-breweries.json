@@ -1,0 +1,33 @@
+{
+  "$comment": "Recorded shape of a geo-places SearchText response (API v2) for an industry with no category. Fictional.",
+  "PricingBucket": "Stored",
+  "ResultItems": [
+    {
+      "PlaceId": "AQAAAFixture-brewery-1",
+      "PlaceType": "PointOfInterest",
+      "Title": "Moda Bira Atölyesi",
+      "Address": {
+        "Label": "Caferağa Mahallesi, Kadıköy/İstanbul, Türkiye"
+      },
+      "Position": [
+        29.101486,
+        40.989978
+      ],
+      "Categories": [
+        {
+          "Id": "bar_or_pub",
+          "Name": "Bar or Pub",
+          "LocalizedName": "Bar or Pub",
+          "Primary": true
+        }
+      ],
+      "Contacts": {
+        "Websites": [
+          {
+            "Value": "http://moda-bira.example/"
+          }
+        ]
+      }
+    }
+  ]
+}

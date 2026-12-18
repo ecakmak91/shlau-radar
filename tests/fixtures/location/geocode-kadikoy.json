@@ -1,0 +1,27 @@
+{
+  "$comment": "Recorded shape of a geo-places Geocode response (API v2) for a district. Fictional values.",
+  "PricingBucket": "Stored",
+  "ResultItems": [
+    {
+      "PlaceId": "AQAAAFixture-locality",
+      "PlaceType": "District",
+      "Title": "Kadıköy, İstanbul, Türkiye",
+      "Address": {
+        "Label": "Kadıköy, İstanbul, Türkiye",
+        "Country": {
+          "Code2": "TR",
+          "Name": "Türkiye"
+        },
+        "District": "Kadıköy",
+        "Locality": "İstanbul"
+      },
+      "Position": [
+        29.03,
+        40.99
+      ],
+      "MatchScores": {
+        "Overall": 0.97
+      }
+    }
+  ]
+}
